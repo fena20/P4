@@ -1,0 +1,36 @@
+
+======================================================================
+TABLE 1: SYSTEM HYPERPARAMETERS
+======================================================================
+
+Physical Parameters:
+  Thermal Resistance (R)           : 4.00 °C/kW
+  Thermal Capacitance (C)          : 20.00 kWh/°C
+  HVAC Power (P_hvac)              : 6.00 kW
+  Coefficient of Performance (COP) : 3.50
+  Time Step (dt)                   : 1 minutes
+
+Comfort Parameters:
+  Target Temperature (T_target)    : 21.0 °C
+  Comfort Range                    : [19.0, 23.0] °C
+
+Safety Parameters:
+  Min. Switch Interval (Lockout)   : 15 minutes
+  Sensor Noise (σ)                 : 0.20 °C
+
+RL Hyperparameters (PPO):
+  Learning Rate                    : 3e-4
+  Batch Size                       : 64
+  N Steps                          : 2048
+  N Epochs                         : 10
+  Discount Factor (γ)              : 0.99
+  GAE Lambda (λ)                   : 0.95
+
+Reward Function Weights:
+  Energy Cost                      : 1.0 ($/kWh × Price)
+  Comfort Penalty (violations)     : 500.0 (quadratic, outside bounds)
+  Comfort Penalty (within bounds)  : 1.0 (quadratic, tracking)
+  Switching Penalty                : 0.5 (per switch)
+  Override Penalty                 : 2.0 (safety teaching)
+
+======================================================================

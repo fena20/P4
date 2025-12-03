@@ -1,0 +1,25 @@
+
+======================================================================
+TABLE 4: GRID IMPACT ANALYSIS
+======================================================================
+
+Time Period                   Baseline      PI-DRL        Reduction
+----------------------------------------------------------------------
+Avg. Peak Power (kW)              4.06        0.00       100.0%
+  (17:00 - 21:00)
+
+Avg. Off-Peak Power (kW)          3.78        0.00       100.0%
+  (All other hours)
+
+Max. Peak Load (kW)               6.00        0.00      --
+
+Carbon Footprint (kg CO2)       828.60        0.00       100.0%
+  (Grid intensity: 0.5 kg/kWh)
+
+----------------------------------------------------------------------
+Grid Benefits:
+  - Peak demand reduction helps defer grid infrastructure upgrades
+  - Lower coincident peak reduces system-wide strain during critical hours
+  - Carbon reduction equivalent to 372.9 kg avoided via coal
+  - Annual scaled savings (1000 homes): $995424
+======================================================================

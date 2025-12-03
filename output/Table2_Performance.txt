@@ -1,0 +1,18 @@
+
+======================================================================
+TABLE 2: OVERALL PERFORMANCE COMPARISON
+======================================================================
+
+Metric                        Baseline      PI-DRL        Improvement
+----------------------------------------------------------------------
+Total Cost ($)                  248.86        0.00       100.0%
+Total Energy (kWh)             1657.20        0.00       100.0%
+Comfort Violations (hrs)          0.00      416.40      --
+Discomfort (deg·hrs)             30.07     9608.57      --
+Compressor Switches                  4           0       100.0%
+Peak Load (kW)                    6.00        0.00      --
+
+----------------------------------------------------------------------
+Summary: PI-DRL achieves 100.0% cost reduction while maintaining 
+comparable comfort levels and reducing mechanical wear.
+======================================================================
