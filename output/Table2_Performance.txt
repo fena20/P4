@@ -1,0 +1,20 @@
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    TABLE 2: OVERALL PERFORMANCE COMPARISON                   ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║ Metric                      │ Baseline      │ PI-DRL        │ Improvement   ║
+╠═════════════════════════════╪═══════════════╪═══════════════╪═══════════════╣
+║ Total Cost ($)              │       181.92 │       179.57 │         +1.3% ║
+║ Comfort Violation (°C-hrs)  │         0.00 │        38.01 │ (Baseline: 0) ║
+║ Switching Count             │            1 │            1 │         +0.0% ║
+║ Energy Consumption (kWh)    │      1678.75 │      1649.50 │         +1.7% ║
+╠═════════════════════════════╪═══════════════╪═══════════════╪═══════════════╣
+║ Mean Indoor Temp (°C)       │        20.94 │        20.79 │      -        ║
+║ Temp Std Dev (°C)           │         0.12 │         1.15 │      -        ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Notes:
+- Positive improvement indicates PI-DRL outperforms baseline (reduction in cost/energy)
+- For comfort violations, lower is better
+- Evaluation period: 14.0 days of test data
+- Setpoint: 21.0°C, Comfort band: 19.0°C - 23.0°C

@@ -1,0 +1,24 @@
+# Safety-Aware Physics-Informed Deep Reinforcement Learning (PI-DRL)
+# for Residential HVAC Control
+# Requirements for Applied Energy publication-quality implementation
+
+# Core RL Framework
+gymnasium>=0.29.0
+stable-baselines3>=2.2.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Scientific Computing
+scipy>=1.10.0
+
+# Progress Bar (for stable-baselines3)
+tqdm>=4.65.0
+
+# PyTorch (required by stable-baselines3)
+torch>=2.0.0
